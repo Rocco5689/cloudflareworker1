@@ -50,8 +50,7 @@ export default {
   <body>
     <main>
       <div>
-        <h1>Hello World</h1>
-        <p>This text is showing updates are working.</p>
+        <h1>Game Time ...</h1>
       </div>
     </main>
   </body>
