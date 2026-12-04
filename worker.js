@@ -62,6 +62,7 @@ export default {
       <div>
         <h1>### PREVIEW SITE ###</h1>
         <h1>Game Time ...</h1>
+        <p>${env.ENVIRONMENT ?? "production"}</p>
       </div>
     </main>
   </body>

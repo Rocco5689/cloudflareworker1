@@ -9,5 +9,8 @@ binding = "ASSETS"
 [triggers]
 crons = [ "* * * * *" ]
 
+[vars]
+ENVIRONMENT = "production"
+
 [previews.vars]
 ENVIRONMENT = "preview"
