@@ -1,14 +1,4 @@
 export default {
-  async scheduled(controller) {
-    console.log({
-      message: "Cron trigger fired",
-      cron: controller.cron,
-      scheduledTime: new Date(controller.scheduledTime).toISOString(),
-      actualTime: new Date().toISOString(),
-      type: controller.type,
-    });
-  },
-
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname !== "/") {
@@ -60,7 +50,8 @@ export default {
   <body>
     <main>
       <div>
-        <h1>Game Time ...</h1>
+        <h1>### PRODUCTION SITE ###</h1>
+        <h1>Hello World</h1>
       </div>
     </main>
   </body>
