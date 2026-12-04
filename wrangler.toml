@@ -9,5 +9,5 @@ binding = "ASSETS"
 [triggers]
 crons = [ "* * * * *" ]
 
-[previews.media]
-binding = "BINDING_VIDEO"
+[previews.vars]
+ENVIRONMENT = "preview"
