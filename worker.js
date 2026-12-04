@@ -1,4 +1,14 @@
 export default {
+  async scheduled(controller) {
+    console.log({
+      message: "Cron trigger fired",
+      cron: controller.cron,
+      scheduledTime: new Date(controller.scheduledTime).toISOString(),
+      actualTime: new Date().toISOString(),
+      type: controller.type,
+    });
+  },
+
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname !== "/") {
