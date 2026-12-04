@@ -1,11 +1,18 @@
 export default {
-  async fetch(request) {
-    const url = new URL(request.url);
-    return Response.json({
-      ok: true,
-      service: "cloudflareworker1",
-      path: url.pathname,
-      method: request.method,
-    });
+  async fetch() {
+    return new Response(
+      `<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hello World</title>
+  </head>
+  <body>
+    <h1>Hello World</h1>
+  </body>
+</html>`,
+      { headers: { "content-type": "text/html; charset=utf-8" } },
+    );
   },
 };
